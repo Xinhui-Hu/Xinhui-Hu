@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#054257">
-  <meta name="description" content="Xinhui Hu — Human–Computer Interaction and Design Science">
+  <meta name="description" content="Xinhui Hu’s design portfolio. Virtual reality, Unity games and digital fabrication at Fab Lab Oulu.">
   <title>Portfolio | Xinhui Hu</title>
   <link rel="icon" href="./images/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./css/style.css">
   <script defer src="./js/navigation.js"></script>
 </head>
-<body>
-<div class="screen">
+<body class="pf-page">
+<div class="screen" id="top">
   <header>
     <a class="brand" href="./index.html" aria-label="Xinhui Hu home">Xinhui Hu</a>
     <button type="button" class="menu" aria-expanded="false" aria-controls="links" aria-label="Open navigation">
@@ -25,10 +25,200 @@
       <a href="./cv.html">CV</a>
     </nav>
   </header>
-  <main class="section">
-    <h1>Portfolio</h1>
+  <main class="pf">
+    <div class="pf-mast">
+      <h1>Portfolio</h1>
+      <div class="pf-index" role="navigation" aria-label="Portfolio sections">
+        <a href="#vr"><span>01</span> Virtual Reality</a>
+        <a href="#games"><span>02</span> Game Design</a>
+        <a href="#fabrication"><span>03</span> Digital Fabrication</a>
+      </div>
+      <a class="pf-link pf-download" href="./portfolio/Xinhui-Hu-Portfolio.pdf" download>
+        Download PDF
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v15m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>
+      </a>
+    </div>
+
+    <!-- 01 · Virtual Reality -->
+    <section id="vr" class="pf-sheet" aria-labelledby="vr-heading">
+      <div class="pf-running">
+        <b>Xinhui Hu</b><span>Design Portfolio</span><span>01 / 03</span>
+      </div>
+      <div class="pf-feature">
+        <div class="pf-copy">
+          <div class="pf-label">01 &nbsp; / &nbsp; Virtual Reality</div>
+          <h2 id="vr-heading">A Day in the Life of a Librarian</h2>
+          <p>In this VR simulation, players take on the role of a patron selected to serve as a librarian for a day at their local public library. They field both routine and unexpected questions from fellow patrons, explore the breadth of librarians’ responsibilities, and weigh in on community outreach and budget allocation.</p>
+          <div class="pf-links">
+            <a class="pf-link" href="https://canva.link/7pv4kwlw8fik4m6">View project</a>
+            <span class="pf-tool">Unreal Engine 5</span>
+          </div>
+        </div>
+        <figure class="pf-library">
+          <video controls playsinline preload="none" aria-label="A Day in the Life of a Librarian. Silent VR walkthrough."
+                 poster="./design-projects/images/library-overview.png" src="./design-projects/videos/librarian-vr.mp4">
+            <a href="./design-projects/videos/librarian-vr.mp4">Watch the walkthrough</a>
+          </video>
+          <img class="pf-on-paper" src="./portfolio/library.jpg" alt="An overhead view of the virtual public library.">
+        </figure>
+      </div>
+
+      <div class="pf-stills">
+        <figure>
+          <img src="./portfolio/reference.jpg" alt="A patron asks whether he can stay in the library overnight.">
+          <figcaption><strong>At the reference desk</strong>A patron has nowhere to stay tonight. What help can a librarian provide?</figcaption>
+        </figure>
+        <figure>
+          <img src="./portfolio/collections.jpg" alt="Two librarians sort books at a conference table.">
+          <figcaption><strong>Behind the scenes</strong>Two librarians explain how they review donated books and decide which titles to remove from the collection.</figcaption>
+        </figure>
+        <figure>
+          <img src="./portfolio/budget.jpg" alt="Seven sliders for allocating the library budget.">
+          <figcaption><strong>The budget meeting</strong>Players divide $2 million among seven areas, including collections, digital inclusion and community outreach.</figcaption>
+        </figure>
+      </div>
+      <div class="pf-sign">
+        <a href="mailto:xhu15@illinois.edu">xhu15@illinois.edu</a>
+        <a href="https://canva.link/7pv4kwlw8fik4m6">View the project <img src="./portfolio/library-qr.png" alt="QR code for the project"></a>
+      </div>
+    </section>
+
+    <!-- 02 · Game Design -->
+    <section id="games" class="pf-sheet" aria-labelledby="games-heading">
+      <div class="pf-running">
+        <b>Xinhui Hu</b><span>Design Portfolio</span><span>02 / 03</span>
+      </div>
+      <div class="pf-game-heading">
+        <div class="pf-label" id="games-heading">02 &nbsp; / &nbsp; Game Design</div>
+        <h2 class="pf-on-paper">Unity Games</h2>
+      </div>
+      <div class="pf-games">
+        <article id="shooter">
+          <div class="pf-gallery" role="group" aria-label="Space Shooter views">
+            <div class="pf-images">
+              <img src="./portfolio/flight.jpg" alt="The player flies down a holiday corridor, dodging obstacles.">
+              <img src="./images/UnityGame_Corridor.gif" loading="lazy" alt="A flight through a holiday corridor.">
+              <img src="./images/UnityGame_Boss.gif" loading="lazy" alt="The boss battle against a giant gift box.">
+            </div>
+            <div class="pf-tabs">
+              <label><input type="radio" name="flight" value="still"><span>Still</span></label>
+              <label><input type="radio" name="flight" value="second"><span>Flight</span></label>
+              <label><input type="radio" name="flight" value="third"><span>Boss battle</span></label>
+            </div>
+          </div>
+          <div class="pf-project-text">
+            <div class="pf-label">Unity &nbsp; / &nbsp; 3D on-rails shooter</div>
+            <h2>Space Shooter</h2>
+            <p>In <em>Gift Collector</em>, players fly through snowfields and holiday hallways, aiming at spinning teddy bears. Shooting a double-layered gift reveals a cookie. Players can then steer into it for extra points.</p>
+            <div class="pf-links">
+              <a class="pf-link" href="https://xinhui-hu.wixsite.com/research/gsd551finaldemo">Project details</a>
+              <a class="pf-link" href="https://xinhui-hu.itch.io/gsd551finaldemo">Prototype on itch.io</a>
+            </div>
+          </div>
+          <figure class="pf-aside">
+            <img src="./portfolio/boss.jpg" alt="The bell on the final gift box glows as a target.">
+            <figcaption><strong>The final gift</strong>Players aim for a swinging bell. When the outer box disappears, a spinning wreath becomes the new target.</figcaption>
+          </figure>
+        </article>
+
+        <article id="cats">
+          <div class="pf-gallery" role="group" aria-label="Cat Follow, Cat Push views">
+            <div class="pf-images">
+              <img src="./portfolio/cats.png" alt="The player and cats on grassy platforms above a turquoise landscape.">
+              <img src="./portfolio/follow.png" alt="A friendly cat follows the player.">
+              <img src="./portfolio/push.png" alt="A cat pushes the player backwards.">
+            </div>
+            <div class="pf-tabs">
+              <label><input type="radio" name="cat" value="still" checked><span>Level</span></label>
+              <label><input type="radio" name="cat" value="second"><span>Follow</span></label>
+              <label><input type="radio" name="cat" value="third"><span>Push</span></label>
+            </div>
+          </div>
+          <div class="pf-project-text">
+            <div class="pf-label">Unity &nbsp; / &nbsp; Platformer</div>
+            <h2>Cat Follow, Cat Push</h2>
+            <p>Some cats follow you home. Others push you off the platform and run away. You can’t tell which is which by looking at them. The goal is to get five cats to follow you without falling.</p>
+            <div class="pf-links">
+              <a class="pf-link" href="https://xinhui-hu.wixsite.com/research/projects-6">Project details</a>
+              <a class="pf-link" href="https://xinhui-hu.itch.io/gsd511platformer">Prototype on itch.io</a>
+            </div>
+          </div>
+          <figure class="pf-aside">
+            <img src="./portfolio/push.png" alt="The knockback effect sends the player across a platform.">
+            <figcaption><strong>A useful push</strong>Players can use the momentum from a cat’s push to jump to the next platform.</figcaption>
+          </figure>
+        </article>
+      </div>
+      <div class="pf-sign">
+        <a href="mailto:xhu15@illinois.edu">xhu15@illinois.edu</a>
+        <a href="https://xinhui-hu.wixsite.com/research/unity-game-programming-examples">Explore the Unity projects <img src="./portfolio/games-qr.png" alt="QR code for the Unity projects"></a>
+      </div>
+    </section>
+
+    <!-- 03 · Digital Fabrication -->
+    <section id="fabrication" class="pf-sheet" aria-labelledby="clock-heading">
+      <div class="pf-running">
+        <b>Xinhui Hu</b><span>Design Portfolio</span><span>03 / 03</span>
+      </div>
+      <div class="pf-feature pf-fab">
+        <div class="pf-copy">
+          <div class="pf-label">03 &nbsp; / &nbsp; Digital Fabrication</div>
+          <h2 id="clock-heading">Modern Weasley Clock</h2>
+          <p>Inspired by the Weasley family’s clock in <em>Harry Potter</em>, I built a clock that shows where someone is. When their phone enters a designated area, a motor moves the hand to the corresponding symbol on the wooden dial.</p>
+          <p>One of those places is “Neptune.” Users can assign this label to a location where they feel safe, letting family members know they’re okay while keeping the exact location private.</p>
+          <div class="pf-links">
+            <a class="pf-link" href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/finalprojectlog.html">Build log</a>
+            <a class="pf-link" href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/Files/Final/functioning.mp4">Watch the prototype</a>
+          </div>
+        </div>
+        <figure class="pf-clock">
+          <img src="./portfolio/clock.jpg" alt="The engraved wooden clock face with a single hand and twelve engraved icons.">
+          <div><img src="./portfolio/assembly.jpg" alt="The stepper motor and electronics on the back of the clock."></div>
+        </figure>
+      </div>
+
+      <div class="pf-weekly">
+        <div class="pf-week-title">
+          <div>
+            <div class="pf-label">Fab Lab Oulu &nbsp; / &nbsp; 2020</div>
+            <h2>Fab Academy Weekly Projects</h2>
+          </div>
+          <a class="pf-link" href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/index.html#portfolio">All 19 weeks</a>
+        </div>
+        <div class="pf-weeks">
+          <a href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/Week3_computer_controlled_cutting.html">
+            <img src="./portfolio/week-03.jpg" alt="A star-shaped solid assembled from laser-cut panels.">
+            <span class="pf-label">Week 03</span><strong>Laser cutting</strong>
+            <span>A small stellated dodecahedron assembled from a parametric kit.</span>
+          </a>
+          <a href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/Week5_3D_printing_and_scanning.html">
+            <img src="./portfolio/week-05.jpg" alt="A white 3D print of five intersecting tetrahedra.">
+            <span class="pf-label">Week 05</span><strong>3D printing</strong>
+            <span>Five intersecting tetrahedra modeled in Blender and 3D printed.</span>
+          </a>
+          <a href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/Week7_Computer_Controlled_Machining.html">
+            <img src="./portfolio/week-07.jpg" alt="A CNC router cutting the shelf components.">
+            <span class="pf-label">Week 07</span><strong>CNC machining</strong>
+            <span>A low-poly bear model sliced into interlocking parts for a shelf.</span>
+          </a>
+          <a href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/Week17_Invention_IP_Income.html">
+            <img src="./portfolio/week-17.jpg" alt="Laser-cut gears and a rack for the drawing machine.">
+            <span class="pf-label">Week 17</span><strong>Machine design</strong>
+            <span>Gears and tracks I designed and laser-cut for our team’s drawing machine.</span>
+          </a>
+        </div>
+      </div>
+      <div class="pf-sign">
+        <a href="mailto:xhu15@illinois.edu">xhu15@illinois.edu</a>
+        <a href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/index.html#portfolio">Browse Fab Academy <img src="./portfolio/fabrication-qr.png" alt="QR code for the Fab Academy archive"></a>
+      </div>
+    </section>
   </main>
-  <footer id="page-footer"><a class="home-link" href="./index.html">Home</a></footer>
+
+  <footer id="page-footer">
+    <a class="home-link" href="./index.html">← Home</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </div>
 </body>
 </html>
