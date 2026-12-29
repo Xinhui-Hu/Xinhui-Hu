@@ -1,9 +1,448 @@
 <!doctype html>
-<html>
-  <head>
-    <title>This is the title of the webpage!</title>
-  </head>
-  <body>
-    <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#054257">
+  <meta name="description" content="Xinhui Hu — Human–Computer Interaction and Design Science">
+  <title>Xinhui Hu | HCI &amp; Design Science</title>
+  <link rel="icon" href="./images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/navigation.js"></script>
+  <script defer src="./js/slideshow.js"></script>
+</head>
+<body>
+<div class="screen">
+  <header>
+    <a class="brand" href="./index.html" aria-label="Xinhui Hu home">Xinhui Hu</a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="links" aria-label="Open navigation">
+      <svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h28"/><path d="M1 16h28"/></svg>
+    </button>
+    <nav id="links" aria-label="Main">
+      <a href="./index.html">About</a>
+      <a href="./research.html">Research</a>
+      <a href="./portfolio.html">Portfolio</a>
+      <a href="./publications.html">Publications</a>
+      <a href="./cv.html">CV</a>
+    </nav>
+  </header>
+  <main class="home">
+    <section class="identity">
+      <div class="field">HCI<span class="separator">/</span>Design Science<span class="separator breakable">/</span><span class="specialty">EMPATHIC TECHNOLOGY</span></div>
+      <h1>Xinhui Hu</h1>
+      <p>Designing the world behind every “Who”.</p>
+    </section>
+    <section id="theatre" aria-label="An introduction in eight scenes" aria-roledescription="carousel">
+      <!-- The viewports below isolate the original miniatures from the typeset mockups.
+           Website text, dialogue, navigation and playback controls are live HTML. -->
+      <svg class="art" viewBox="0 84 1672 752" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <image id="one" width="1672" height="941" href="./images/scene-01.webp" preserveAspectRatio="none"></image>
+          <image id="two" width="1672" height="941" href="./images/scene-02.webp" preserveAspectRatio="none"></image>
+          <image id="three" width="1672" height="941" href="./images/scene-03.webp" preserveAspectRatio="none"></image>
+          <image id="four" width="1672" height="941" href="./images/scene-04.webp" preserveAspectRatio="none"></image>
+          <image id="five" width="1672" height="941" href="./images/scene-05.webp" preserveAspectRatio="none"></image>
+          <image id="six" width="1672" height="941" href="./images/scene-06.webp" preserveAspectRatio="none"></image>
+          <image id="seven" width="1672" height="941" href="./images/scene-07.webp" preserveAspectRatio="none"></image>
+          <image id="eight" width="1672" height="941" href="./images/scene-08.webp" preserveAspectRatio="none"></image>
+          <clipPath id="base"><path d="M335 833V511H719V424H896L902 457H924V387H1671V833Z"></path></clipPath>
+          <clipPath id="eaves"><path d="M1036 371L1047 348 1084 317 1095 294 1211 186 1370 175 1371 143 1479 139 1480 201 1601 350V405H1170V371Z"></path></clipPath>
+          <clipPath id="porch"><path d="M1033 370H1178V477H1043V411H1011V386Z"></path></clipPath>
+          <clipPath id="porch-end"><path d="M1033 370H1172V479H1043V411H1011V386Z"></path></clipPath>
+          <clipPath id="blue"><path d="M1128 393V248H1156V225H1441V244H1468V393Z"></path></clipPath>
+          <clipPath id="lamp"><path d="M1160 235V209L1184 203Q1175 84 1295 84Q1410 84 1404 206V235Z M1432 152H1468V190H1432Z"></path></clipPath>
+          <radialGradient id="aura"><stop stop-color="#ffc465" stop-opacity=".64"></stop><stop offset=".45" stop-color="#ffb645" stop-opacity=".25"></stop><stop offset="1" stop-color="#ffa435" stop-opacity="0"></stop></radialGradient>
+          <clipPath id="bright"><path d="M1192 84H1419V234H1163V217L1193 194 1210 186 1260 178V174L1194 162Z"></path></clipPath>
+        </defs>
+        <g class="frame current">
+          <use href="#one" clip-path="url(#base)"></use>
+          <use href="#one" clip-path="url(#eaves)"></use>
+          <use href="#two" clip-path="url(#porch)"></use>
+        </g>
+        <g class="frame">
+          <use href="#two" clip-path="url(#base)"></use>
+          <use href="#one" clip-path="url(#eaves)"></use>
+          <use href="#two" clip-path="url(#porch)"></use>
+        </g>
+        <g class="frame">
+          <use href="#three" clip-path="url(#base)"></use>
+          <use href="#one" clip-path="url(#eaves)"></use>
+          <use href="#two" clip-path="url(#porch-end)"></use>
+        </g>
+        <g class="frame">
+          <use href="#four" clip-path="url(#base)"></use>
+          <use href="#four" clip-path="url(#blue)"></use>
+          <use href="#seven" clip-path="url(#lamp)"></use>
+        </g>
+        <g class="frame">
+          <use href="#five" clip-path="url(#base)"></use>
+          <use href="#four" clip-path="url(#blue)"></use>
+          <use href="#seven" clip-path="url(#lamp)"></use>
+        </g>
+        <g class="frame">
+          <use href="#six" clip-path="url(#base)"></use>
+          <use href="#seven" clip-path="url(#blue)"></use>
+          <use href="#seven" clip-path="url(#lamp)"></use>
+        </g>
+        <g class="frame">
+          <use href="#seven" clip-path="url(#base)"></use>
+          <use href="#seven" clip-path="url(#blue)"></use>
+          <use href="#seven" clip-path="url(#lamp)"></use>
+        </g>
+        <g class="frame">
+          <use href="#eight" clip-path="url(#base)"></use>
+          <use href="#eight" clip-path="url(#blue)"></use>
+          <use href="#seven" clip-path="url(#lamp)"></use>
+          <use href="#eight" clip-path="url(#bright)"></use>
+          <ellipse cx="1293" cy="170" rx="108" ry="90" fill="url(#aura)" opacity=".36"></ellipse>
+        </g>
+      </svg>
+      <div id="speech" class="speech host">
+        <svg class="tail" aria-hidden="true"><path></path></svg>
+        <span id="speaker" class="visually-hidden">Xinhui Hu says </span>
+        <span id="line">An HCI researcher, a user-centered designer, a design scientist, an empathic VR developer, a game studies scholar, a data storyteller, and a cognitive UX researcher.</span>
+      </div>
+    </section>
+    <section class="classic-copy" hidden>
+      <p id="intro">An HCI researcher, a user-centered designer, a design scientist, an empathic VR developer, a game studies scholar, a data storyteller, and a cognitive UX researcher.</p>
+    </section>
+  </main>
+  <footer id="home-footer">
+    <div class="modes" role="group" aria-label="Homepage style">
+      <button id="explore" aria-pressed="true">Explore</button>
+      <span aria-hidden="true">/</span>
+      <button id="classic" aria-pressed="false">Classic</button>
+    </div>
+    <div id="story-controls">
+      <div class="sequence" role="group" aria-label="Go to scene">
+        <svg viewBox="0 0 280 42" preserveAspectRatio="none" aria-hidden="true"><path d="M17.5 9Q140 57 262.5 9"/></svg>
+      </div>
+      <div class="playback" role="group" aria-label="Scene controls">
+        <button id="previous" type="button" aria-label="Previous scene" title="Previous scene">
+          <svg viewBox="0 0 36 28" aria-hidden="true"><path d="M34 14H3m10-10L3 14l10 10"/></svg>
+        </button>
+        <button id="playback" aria-label="Pause slideshow" title="Pause slideshow">
+          <svg viewBox="0 0 28 28" aria-hidden="true"><path class="pause" d="M10 6v16m8-16v16"/><path class="play" d="M7 5l15 9-15 9Z"/></svg>
+        </button>
+        <button id="next" type="button" aria-label="Next scene" title="Next scene">
+          <svg viewBox="0 0 36 28" aria-hidden="true"><path d="M2 14h31M23 4l10 10-10 10"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div id="home-modules">
+  
+<!-- About -->
+  <section class="hm-section" aria-label="About">
+    <div class="hm-label">Background</div>
+    <h2 class="hm-heading">About Xinhui Hu</h2>
+    <div class="hm-about">
+
+      <div class="hm-bio">
+        <p>I am Xinhui Hu, an HCI and design science researcher whose path winds through psychology, technology management, user-centered design, and information science. My work branches into several directions across these domains, guided by a central question: how can technology help us understand experiences and perspectives beyond our own? </p>
+        <p>On the research side, I study how people construct mental models, navigate unfamiliar situations, and make sense of one another through interactive systems. Working across empathic virtual reality, empathic design, and emerging interaction phenomena, I ground this inquiry in cognitive theory and mixed-method empirical studies.</p>
+        <p>Alongside theory and experiments, I am also a builder who works through concrete projects. My hands-on work includes VR scenarios (UE5), Unity games, and digital fabrication. I enjoy exploring research questions through working artifacts and letting practice spark new ones.</p>
+      </div>
+
+      <ul class="hm-edu">
+        <li class="current">
+          <div class="hm-degree">Ph.D. in Information Science</div>
+          <div class="hm-school">University of Illinois Urbana-Champaign, 2026</div>
+        </li>
+        <li>
+          <div class="hm-degree">M.S. in Design Science</div>
+          <div class="hm-school">University of Michigan, 2019</div>
+        </li>
+        <li>
+          <div class="hm-degree">M.S. in Technology Management</div>
+          <div class="hm-school">University of Illinois Urbana-Champaign, 2015</div>
+        </li>
+        <li>
+          <div class="hm-degree">B.S. in Psychology</div>
+          <div class="hm-school">University of Illinois Urbana-Champaign, 2013</div>
+        </li>
+      </ul>
+
+    </div>
+  </section>
+  <!-- Projects -->
+  <section class="hm-section" aria-label="Selected research projects">
+    <div class="hm-label">Selected research</div>
+    <h2 class="hm-heading">Research Projects</h2>
+    <div class="hm-projects">
+
+      <article class="hm-card">
+        <h3>Mental Models of Empathic VR</h3>
+        <p>Can stepping into a virtual world truly evoke empathy—and how? Bridging a field-wide scoping review, original VR development, and experimental research to rethink how empathic VR is understood, designed, and evaluated.</p>
+        <div class="hm-tags">
+          <span class="hm-tag">Mental Models</span>
+          <span class="hm-tag">Virtual Reality</span>
+          <span class="hm-tag">Empathy</span>
+          <span class="hm-tag">User-Centered Design</span>
+        </div>
+        <div class="hm-venue">Dissertation</div>
+      </article>
+
+      <!--article class="hm-card">
+        <h3>“Be Prepared, Not Primed”: Multi-Agent AI for IEP Meetings Preparation</h3>
+        <p>High-stakes IEP meetings are shaped by asymmetric roles, communication barriers, and differing information needs. We designed and evaluated a multi-agent AI system to explore how parents and professionals navigate unequal responsibilities and differing perspectives in special education meetings.</p>
+        <div class="hm-tags">
+          <span class="hm-tag">Human–AI Interaction</span>
+          <span class="hm-tag">IEP &amp; Special Education</span>
+          <span class="hm-tag">Perspective-Taking</span>
+        </div>
+        <div class="hm-venue">ACM CHI ’27</div>
+      </article-->
+
+      <article class="hm-card">
+        <h3>VR-Supported Empathic Design &amp; Creativity</h3>
+        <p>How can VR help designers break past entrenched assumptions and empathy blind spots to truly see the world through users’ eyes? Initiated at the University of Oulu, this multi-year research stream traces how immersive perspective-taking reshapes problem framing and ideation.</p>
+        <div class="hm-tags">
+          <span class="hm-tag">Empathic Design</span>
+          <span class="hm-tag">Virtual Reality</span>
+          <span class="hm-tag">Design Cognition</span>
+          <span class="hm-tag">Perspective-Taking</span>
+        </div>
+        <div class="hm-venue">DESIGN 2020 · ICED ’21 (Reviewers’ Favorite) · ICED ’23 (Reviewers’ Favorite, Young Member’s Best Presentation Award) · ICED ’25 · DESIGN 2026</div>
+      </article>
+
+      <article class="hm-card">
+        <h3>A Scoping Review of Mental Model Research in HCI from 2010 to 2021</h3>
+        <p>Do HCI researchers share a mental model of “mental models”? We mapped twelve years of research to uncover how scholars define the concept, whose mental models they study, and how they elicit them, while tracing the concept’s complex intellectual history to untangle decades of theoretical confusion.</p>
+        <div class="hm-tags">
+          <span class="hm-tag">Mental Models</span>
+          <span class="hm-tag">HCI Theory</span>
+        </div>
+        <div class="hm-venue">HCII'23</div>
+      </article>
+
+    </div>
+  </section>
+
+<!-- Publications -->
+<section class="hm-section" aria-label="Selected publications">
+  <div class="hm-label">Selected work</div>
+  <h2 class="hm-heading">Publications</h2>
+  <ul class="hm-pubs">
+
+    <li class="hm-pub">
+      <span class="hm-year">2027</span>
+      <div>
+        <div class="hm-pub-title">“Be Prepared, Not Primed”: Designing Multi-Agent AI Support for Asymmetric Role Dynamics in IEP Meetings</div>
+        <div class="hm-pub-meta">ACM CHI ’27 <span class="hm-badge">Accepted</span></div>
+      </div>
+    </li>
+
+    <li class="hm-pub">
+      <span class="hm-year">2026</span>
+      <div>
+        <div class="hm-pub-title">Virtual Reality-Supported Empathy in Design: Experimental Evidence on Problem Framing and Ideation</div>
+        <div class="hm-pub-meta">DESIGN ’26</div>
+      </div>
+    </li>
+
+    <li class="hm-pub">
+      <span class="hm-year">2025</span>
+      <div>
+        <div class="hm-pub-title">Beyond Functionality: Co-Designing Voice User Interfaces for Older Adults’ Well-being</div>
+        <div class="hm-pub-meta">ACM CUI ’25</div>
+      </div>
+    </li>
+
+    <li class="hm-pub">
+      <span class="hm-year">2023</span>
+      <div>
+        <div class="hm-pub-title">Bridging Designer-User Gap with a Virtual Reality-Based Empathic Design Approach: Contextual Information Details</div>
+        <div class="hm-pub-meta">ICED ’23 <span class="hm-badge">Reviewers’ Favorite Award</span> <span class="hm-badge">Best Young Presenter Award</span></div>
+      </div>
+    </li>
+
+    <li class="hm-pub">
+      <span class="hm-year">2021</span>
+      <div>
+        <div class="hm-pub-title">Seeing from the Users’ Eyes: An Outlook to Virtual-Reality Based Empathic Design Research</div>
+        <div class="hm-pub-meta">ICED ’21 <span class="hm-badge">Reviewers’ Favorite Award</span></div>
+      </div>
+    </li>
+
+  </ul>
+</section>
+
+  
+<!-- Design Projects -->
+<section class="hm-section" id="design-projects" aria-labelledby="design-heading">
+
+  <div class="dp-header">
+    <div>
+      <div class="hm-label">Selected portfolio</div>
+      <h2 class="hm-heading" id="design-heading">Design Projects</h2>
+    </div>
+
+    <a class="dp-view-all" href="./portfolio.html">
+      View all projects <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+  <div class="dp-layout">
+
+    <!-- 01 · Librarian VR -->
+    <article class="dp-featured">
+
+      <div class="dp-frame dp-film">
+        <video controls playsinline preload="none"
+               aria-label="A Day in the Life of a Librarian"
+               poster="./design-projects/images/library-overview.png"
+               src="./design-projects/videos/librarian-vr.mp4">
+        </video>
+
+        <button type="button" class="dp-start"
+                aria-label="Play the VR walkthrough" hidden>
+        </button>
+      </div>
+
+      <div class="dp-info">
+        <div class="dp-label">01 &nbsp; / &nbsp; Virtual Reality</div>
+        <h3><a href="https://canva.link/7pv4kwlw8fik4m6">A Day in the Life of a Librarian</a></h3>
+        <p>
+          Can VR foster empathy through an ordinary day at work? Built in Unreal Engine 5, this immersive simulation invites players to experience the often-overlooked responsibilities, professional dilemmas, and resource constraints of public librarianship.
+        </p>
+      </div>
+
+    </article>
+
+    <!-- Secondary Projects -->
+    <div class="dp-list">
+
+      <!-- 02 · Modern Weasley Clock -->
+      <article class="dp-item">
+
+        <div class="dp-frame">
+          <video autoplay muted loop playsinline controls
+                 src="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/presentation.mp4">
+          </video>
+        </div>
+
+        <div class="dp-info">
+          <div class="dp-label">02 &nbsp; / &nbsp; Fab Academy</div>
+          <h3>
+            <a href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/finalprojectlog.html">
+              Modern Weasley Clock
+            </a>
+          </h3>
+          <p>
+            Inspired by the Weasley Clock in Harry Potter,
+            this physical prototype tracks and displays
+            the whereabouts of its users in real time.
+          </p>
+        </div>
+
+      </article>
+
+      <!-- 03 · Fab Academy Weekly Projects -->
+      <article class="dp-item">
+
+        <div class="dp-frame" id="fab-gallery">
+
+          <img id="fab-cover"
+               src="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/img/test/Screenshot_1.jpg"
+               alt="Fab Academy Week 0"
+               loading="lazy">
+
+          <button type="button" class="fab-arrow"
+                  id="fab-prev" aria-label="Previous image">
+            ‹
+          </button>
+
+          <button type="button" class="fab-arrow"
+                  id="fab-next" aria-label="Next image">
+            ›
+          </button>
+
+        </div>
+
+        <div class="dp-info">
+          <div class="dp-label">03 &nbsp; / &nbsp; Digital Fabrication</div>
+          <h3><a href="https://fabacademy.org/2020/labs/oulu/students/xinhui-hu/index.html#portfolio">Fab Academy Weekly Projects</a></h3>
+          <p>
+            From parametric design and digital fabrication to
+            electronics and embedded programming, a collection
+            of weekly experiments at Fab Lab Oulu.
+          </p>
+        </div>
+
+      </article>
+
+      <!-- 04 · Space Shooter -->
+      <article class="dp-item">
+
+        <div class="dp-frame dp-game">
+
+          <img src="/Xinhui-Hu/images/UnityGame_Corridor.gif"
+               alt="A flying gift box approaches obstacles in a holiday corridor"
+               loading="lazy">
+
+          <img src="/Xinhui-Hu/images/UnityGame_Boss.gif"
+               alt="The three-stage boss battle in Space Shooter"
+               loading="lazy" hidden>
+
+          <button type="button" class="dp-swap"
+                  aria-label="Show boss battle" hidden>
+            1 / 2 <span aria-hidden="true">→</span>
+          </button>
+
+        </div>
+
+        <div class="dp-info">
+          <div class="dp-label">04 &nbsp; / &nbsp; Game Design</div>
+          <h3>
+            <a href="https://xinhui-hu.itch.io/gsd551finaldemo">
+              Space Shooter
+            </a>
+          </h3>
+          <p>
+            Fly through snowfields and holiday hallways, collect
+            teddy bears and cookies, and take on a three-stage
+            boss in this Unity shooter.
+          </p>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+
+</section>
+
+  
+<!-- Contact -->
+<section class="hm-section hm-contact" aria-label="Contact">
+  <div class="hm-label">Get in touch</div>
+  <h2 class="hm-heading">Contact</h2>
+  <p class="hm-contact-line">
+    Welcome to reach out for research collaboration, design projects, or just to say hello.
+  </p>
+  <div class="hm-contact-links">
+    <a href="mailto:your@email.com" class="hm-contact-link">
+      <span class="hm-contact-icon">&#9993;</span>
+      <span>hu.xinhui@outlook.com</span>
+    </a>
+    <a href="./cv.html" class="hm-contact-link">
+      <span class="hm-contact-icon">&#9679;</span>
+      <span>CV</span>
+    </a>
+    <a href="https://scholar.google.com/citations?user=bz6G53MAAAAJ" class="hm-contact-link">
+      <span class="hm-contact-icon">&#9679;</span>
+      <span>Google Scholar</span>
+    </a>
+    <a href="https://www.linkedin.com/in/xinhui-hu-947a9779/" class="hm-contact-link">
+      <span class="hm-contact-icon">&#9679;</span>
+      <span>LinkedIn</span>
+    </a>
+  </div>
+</section>
+
+</div>
+</body>
 </html>
