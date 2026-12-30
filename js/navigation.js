@@ -39,3 +39,16 @@
 document.getElementById('cv-print')?.addEventListener('click', () => {
   window.print();
 });
+
+
+/* Open links in new tabs */
+document.querySelectorAll('a[href]:not([target]):not([download])')
+  .forEach(link => {
+    const href = link.getAttribute('href').trim();
+
+    if (!href || href.startsWith('#')) return;
+    if (!['http:', 'https:', 'file:'].includes(link.protocol)) return;
+
+    link.target = '_blank';
+    link.relList.add('noopener');
+  });
