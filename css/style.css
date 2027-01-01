@@ -2817,3 +2817,95 @@ footer {
     margin: 0 auto 3mm;
   }
 }
+
+
+.pub-teaser.pub-forthcoming {
+  display: grid;
+  place-items: center;
+  background: #fff0d7;
+  color: #054257;
+  border: none;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.2vw, 2.5rem);
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: .03em;
+}
+
+.pub-teaser:has(img) {
+  aspect-ratio: auto;
+  background: transparent;
+}
+
+.pub-teaser img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* ===== Publication Text Teaser ===== */
+
+.pub-teaser.pub-insight {
+  container-type: inline-size;
+  display: grid;
+  align-content: center;
+  aspect-ratio: 16 / 9;
+  background: #fff0d7;
+  color: #054257;
+  border: none;
+  border-radius: 6px;
+}
+
+.insight-body {
+  padding: 5cqi 7cqi;
+  text-align: left;
+}
+
+.insight-title {
+  font-family: var(--serif);
+  font-size: 7.6cqi;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.025em;
+}
+
+.insight-question {
+  margin-top: 1cqi;
+  font-family: var(--serif);
+  font-size: 5.8cqi;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.2;
+  color: #ba5727;
+}
+
+.insight-list {
+  margin-top: 4cqi;
+  font-size: 4.8cqi;
+  line-height: 1.3;
+}
+
+.insight-list > div {
+  display: flex;
+  align-items: center;
+  gap: 4cqi;
+  padding: 1.2cqi 0;
+  border-top: 1px solid rgb(5 66 87 / .16);
+}
+
+.insight-list span {
+  font-family: var(--serif);
+  font-size: 5.2cqi;
+  font-weight: 700;
+  color: #c5612e;
+}
+
+.pub-insight .insight-title,
+.pub-insight .insight-question,
+.pub-insight .insight-list,
+.pub-insight .insight-list span {
+  font-family: "Jost", sans-serif;
+  font-style: normal;
+  font-size: 20px;
+}
