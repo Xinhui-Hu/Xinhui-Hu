@@ -52,3 +52,23 @@ document.querySelectorAll('a[href]:not([target]):not([download])')
     link.target = '_blank';
     link.relList.add('noopener');
   });
+
+// Internal and external link behavior
+document.querySelectorAll('a[href]').forEach(link => {
+
+  if (!link.getAttribute('href') || link.hasAttribute('download')) {
+    return;
+  }
+
+  if (!['http:', 'https:', 'file:'].includes(link.protocol)) {
+    return;
+  }
+
+  if (link.origin === window.location.origin) {
+    link.target = '_self';
+  } else {
+    link.target = '_blank';
+    link.relList.add('noopener');
+  }
+
+});
